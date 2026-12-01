@@ -1,4 +1,4 @@
-# source: TODO-url | saved: 2026-12-01 | status: live
+# source: https://jobs.ashbyhq.com/clickhouse/03b2433e-6a7b-4f79-a75e-c7371365d527 | saved: 2026-12-01 | status: live
 Join us in building the AI layer for Observability!
 
 ClickStack is the open-source observability platform we're building at ClickHouse — logs, metrics, traces, and session replays unified so engineers can find root causes quickly. The interesting work now is in the agent layer: systems that can investigate an incident at 2 AM, propose a root cause, and hand the on-call a concise summary by the time they've logged in.
