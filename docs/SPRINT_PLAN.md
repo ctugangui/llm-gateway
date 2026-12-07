@@ -20,7 +20,7 @@ Re-planned Mon Dec 7, 2026 (option a). Gateway time dropped to about 6 hours a w
 **Fairness test without #29:** #30 compares the per-tenant token limiter on vs. off (noisy batch tenant, interactive p99), instead of a separate priority-admission policy.
 
 ## v1.1: Python and eval track (likely moves to the plumber app)
-#16–#20, #32, #33, and #7 (on hold). This will probably be built inside the plumber app as its AI intake feature, using real anonymized data, and routed through this gateway later. Job postings may never be needed. Decision card: #43, once the plumber v1 pilot is running (around mid-January). Whatever is decided, the gateway-side eval claim needs a public trace in this repo.
+#16–#20, #32, #33, and #7 (on hold). This will probably be built inside the plumber app as its AI intake feature, using real anonymized data, and routed through this gateway later. Job postings may never be needed. Decision card: #45, once the plumber v1 pilot is running (around mid-January). Whatever is decided, the gateway-side eval claim needs a public trace in this repo.
 
 ## Dropped from v1
 - #8 calculator port (#9 covers the same Go basics)
